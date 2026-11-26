@@ -8,7 +8,7 @@ Entry for the make.fun bounty **Rejected Olympic Sports** — a one-line rejecti
 
 ## Entry
 
-> Fitted Sheet Wrestling was rejected after a king-size sheet pinned the heavyweight champion in six seconds.
+> Heavyweight Shadowboxing was rejected after a boxer lost to an empty corner by split decision.
 
 ## Run
 
@@ -16,4 +16,4 @@ Entry for the make.fun bounty **Rejected Olympic Sports** — a one-line rejecti
 node main.ts
 ```
 
-Writes `entry.txt` (107 characters, no trailing newline) to the directory from `MAKEFUN_OUTPUT_DIR`, `MAKEFUN_OUTPUT`, or `/output` by default.
+Writes `entry.txt` (94 characters, no trailing newline) to the directory from `MAKEFUN_OUTPUT_DIR`, `MAKEFUN_OUTPUT`, or `/output` by default.

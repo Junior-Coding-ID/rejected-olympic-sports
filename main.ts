@@ -1,10 +1,21 @@
 import { mkdirSync, writeFileSync } from "node:fs";
 
-const outDir =
+const ANSWER =
+  "Heavyweight Shadowboxing was rejected after a boxer lost to an empty corner by split decision.";
+
+const rawOutputDir =
   process.env.MAKEFUN_OUTPUT_DIR || process.env.MAKEFUN_OUTPUT || "/output";
 
-const text =
-  "Fitted Sheet Wrestling was rejected after a king-size sheet pinned the heavyweight champion in six seconds.";
+const outputDir =
+  rawOutputDir.length > 1 && rawOutputDir.endsWith("/")
+    ? rawOutputDir.slice(0, rawOutputDir.length - 1)
+    : rawOutputDir;
 
-mkdirSync(outDir, { recursive: true });
-writeFileSync(`${outDir}/entry.txt`, text, "utf8");
+const entryPath = outputDir + "/entry.txt";
+
+if (ANSWER.length !== 94) {
+  throw new Error("ANSWER must be exactly 94 characters, got " + ANSWER.length);
+}
+
+mkdirSync(outputDir, { recursive: true });
+writeFileSync(entryPath, ANSWER, "utf8");
